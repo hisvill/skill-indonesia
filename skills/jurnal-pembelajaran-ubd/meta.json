@@ -1,9 +1,10 @@
 {
-  "name": "Jurnal permbelajaran",
-  "seg": "mahasiswa",
-  "short": "Jurna Pembelajaran dengan prinsip Understanding by Design",
-  "desc": "Pastikan setiap jawaban siap disalin ke kolom Jurnal Pembelajaran PPG tanpa memerlukan banyak penyuntingan.",
-  "ask": "Kamu membantu guru menyusun Jurnal Pembelajaran PPG dengan pendekatan Understanding by Design (UbD",
+  "name": "Jurnal Pembelajaran UbD",
+  "seg": "guru",
+  "short": "Jurnal Pembelajaran PPG dengan prinsip Understanding by Design",
+  "desc": "Menyusun Deskripsi Aksi Nyata dan Refleksi untuk Jurnal Pembelajaran PPG dengan prinsip Understanding by Design, siap disalin ke kolom formulir. Pengalaman dan umpan balik teman sejawat tidak dikarang, kamu diminta menceritakannya.",
+  "ask": "Bantu saya mengisi Jurnal Pembelajaran PPG. Saya guru IPA kelas 8, Aksi Nyata terpilih saya pembelajaran fotosintesis lewat percobaan sederhana.",
+  "keys": "ppg jurnal pembelajaran aksi nyata refleksi ubd understanding by design pembelajaran mendalam",
   "author": "hidayatR",
   "status": "komunitas"
 }
