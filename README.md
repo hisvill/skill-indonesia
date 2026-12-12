@@ -30,4 +30,4 @@ Skill yang disetujui akan tampil di website.
 
 ## Lisensi
 
-Isi skill di repo ini memakai lisensi [CC BY 4.0](LICENSE): boleh dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asal mencantumkan nama pembuatnya (lihat `author` di `meta.json`) dan sumbernya.
+Isi skill di repo ini memakai lisensi [CC BY 4.0](LICENSE): boleh dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asal mencantumkan nama pembuatnya (lihat `author` di `meta.json`) dan sumbernya. File pendukung dari pihak lain memakai lisensinya sendiri, seperti tertulis di `KREDIT.md` skill itu.
