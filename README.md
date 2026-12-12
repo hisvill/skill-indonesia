@@ -9,6 +9,9 @@ Cara termudah memakai skill di sini: buka **[perpustakaan-skill.vercel.app](http
 ```
 skills/<nama-skill>/SKILL.md    instruksi skill
 skills/<nama-skill>/meta.json   data tampilan di website (kelompok, keterangan, contoh, pembuat)
+skills/<nama-skill>/assets/     file pendukung (audio, gambar), boleh tidak ada
+skills/<nama-skill>/references/ teks acuan, boleh tidak ada
+skills/<nama-skill>/KREDIT.md    sumber dan lisensi file pendukung, kalau ada
 skills/_segmen.json             daftar kelompok
 skill-check.js                  aturan pemeriksaan skill
 tools/periksa.js                menjalankan pemeriksaan untuk semua skill
@@ -27,4 +30,4 @@ Skill yang disetujui akan tampil di website.
 
 ## Lisensi
 
-Isi skill di repo ini memakai lisensi [CC BY 4.0](LICENSE): boleh dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asal mencantumkan nama pembuatnya (lihat `author` di `meta.json`) dan sumbernya.
+Isi skill di repo ini memakai lisensi [CC BY 4.0](LICENSE): boleh dipakai, diubah, dan dibagikan, termasuk untuk keperluan komersial, asal mencantumkan nama pembuatnya (lihat `author` di `meta.json`) dan sumbernya. File pendukung dari pihak lain memakai lisensinya sendiri, seperti tertulis di `KREDIT.md` skill itu.

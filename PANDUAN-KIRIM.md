@@ -6,12 +6,24 @@ Aturan lengkap, termasuk data apa saja yang menjadi publik, ada di [perpustakaan
 
 ## Syarat skill
 
-- Satu folder `skills/<nama-skill>/` berisi **SKILL.md** dan **meta.json** saja. File lain belum diterima.
+- Satu folder `skills/<nama-skill>/` berisi **SKILL.md** dan **meta.json**, ditambah file pendukung kalau perlu (lihat bawah).
 - `name` di SKILL.md sama dengan nama folder: huruf kecil, angka, dan tanda hubung (misalnya `laporan-santri`).
 - `description` menjelaskan apa yang dikerjakan skill dan kapan dipakai (40 sampai 1024 karakter).
 - Isi instruksi minimal 200 karakter, ukuran file maksimal 100 KB.
 - Berbahasa Indonesia, untuk pekerjaan nyata yang berulang.
 - Skill buatanmu sendiri, dan kamu setuju skill itu dibagikan dengan lisensi CC BY 4.0. Boleh terinspirasi skill lain, asal ditulis ulang dan disebut sumbernya.
+
+## File pendukung (boleh, tidak wajib)
+
+Skill boleh membawa file yang dipakainya, misalnya efek suara, gambar contoh, atau daftar acuan.
+
+- Taruh di folder `assets/` (audio, gambar) atau `references/` (teks acuan) di dalam folder skill. Boleh ada subfolder, misalnya `assets/sfx/klik.mp3`.
+- Jenis yang diterima: audio **mp3, wav, ogg**; gambar **png, jpg, webp, gif**; teks **md, txt, csv, json** (teks maksimal 100 KB per file).
+- Semua file pendukung paling besar **4 MB** dan paling banyak **60 file**. Ubah WAV ke MP3 kalau terlalu besar.
+- Skrip, program, HTML, SVG, dan file lain belum diterima.
+- Sebut di SKILL.md kapan setiap file dipakai, misalnya "untuk perpindahan adegan, pakai assets/sfx/whoosh.mp3".
+- File yang bukan buatanmu wajib berlisensi bebas (misalnya CC0 atau CC BY). Tulis sumber dan lisensinya di `KREDIT.md` di folder skill.
+- Catatan: Gemini belum bisa memakai file audio di skill. Claude bisa.
 
 ## Yang tidak diterima
 
@@ -25,7 +37,7 @@ Aturan lengkap, termasuk data apa saja yang menjadi publik, ada di [perpustakaan
 ## Cara 1: tanpa akun GitHub
 
 1. Buka [perpustakaan-skill.vercel.app/kirim.html](https://perpustakaan-skill.vercel.app/kirim.html).
-2. Pilih file SKILL.md atau tempel isinya, lalu isi data tampilannya.
+2. Pilih file SKILL.md atau tempel isinya, lalu isi data tampilannya. Kalau skill-mu punya file pendukung, pilih file .zip berisi folder skill lengkap.
 3. Perbaiki semua yang ditandai **Perlu diperbaiki**, centang persetujuan, lalu tekan **Kirim skill**.
 
 ## Cara 2: dengan akun GitHub
