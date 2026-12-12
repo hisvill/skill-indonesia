@@ -2,6 +2,8 @@
    jadi aturannya selalu sama di kedua tempat.
    checkSkill(teks) -> {ok, name, description, body, errors: [...], warnings: [...]}
    checkMeta(meta, segmen) -> {errors, warnings}
+   checkFiles(files, teksSkill) -> {errors, warnings, count, bytes, kinds}: file pendukung di samping SKILL.md
+     (files = [{path, bytes: Uint8Array}], path relatif dari folder skill, misalnya assets/sfx/klik.mp3)
    errors menahan kiriman; warnings perlu dibaca peninjau, tidak menahan. */
 (function (root) {
   const MAX_BYTES = 100 * 1024;
@@ -103,7 +105,72 @@
     return {errors, warnings};
   }
 
-  const api = {checkSkill, checkMeta, NAME_RE, MAX_BYTES};
+  /* ---------- File pendukung ----------
+     Boleh: KREDIT.md di folder skill, dan file di folder assets/ atau references/.
+     Jenis yang diterima hanya audio, gambar, dan teks; isinya dicocokkan dengan jenis file (bukan cuma nama).
+     Skrip, program, HTML, dan SVG tidak diterima: file ini ikut tayang di website dan bisa dibuka langsung. */
+  const FILE_MAX_TOTAL = 4 * 1000 * 1000, FILE_MAX_COUNT = 60;
+  const FILE_DIRS = ["assets", "references"];
+  const FILE_TYPES = {mp3: "audio", wav: "audio", ogg: "audio", png: "gambar", jpg: "gambar", jpeg: "gambar", webp: "gambar", gif: "gambar",
+    md: "teks", txt: "teks", csv: "teks", json: "teks"};
+  const SEG_RE = /^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$/;
+  const at = (b, i, s) => [...s].every((c, k) => b[i + k] === c.charCodeAt(0));
+  const SNIFF = {
+    mp3: b => at(b, 0, "ID3") || (b[0] === 0xFF && (b[1] & 0xE0) === 0xE0),
+    wav: b => at(b, 0, "RIFF") && at(b, 8, "WAVE"),
+    ogg: b => at(b, 0, "OggS"),
+    png: b => b[0] === 0x89 && at(b, 1, "PNG\r\n\x1a\n"),
+    jpg: b => b[0] === 0xFF && b[1] === 0xD8 && b[2] === 0xFF,
+    webp: b => at(b, 0, "RIFF") && at(b, 8, "WEBP"),
+    gif: b => at(b, 0, "GIF87a") || at(b, 0, "GIF89a")
+  };
+  SNIFF.jpeg = SNIFF.jpg;
+  const ukuran = n => n >= 1e6 ? `${(n / 1e6).toFixed(1).replace(".", ",")} MB` : `${Math.max(1, Math.round(n / 1e3))} KB`;
+
+  function checkFiles(files, skillText) {
+    const errors = [], warnings = [], kinds = {}, seen = new Set(), unmentioned = [];
+    let total = 0;
+    files = files || [];
+    if (files.length > FILE_MAX_COUNT) errors.push(`Terlalu banyak file pendukung (${files.length}). Maksimal ${FILE_MAX_COUNT}.`);
+    const dec = typeof TextDecoder !== "undefined" ? new TextDecoder("utf-8", {fatal: true}) : null;
+    for (const f of files) {
+      const p = String(f.path || ""), b = f.bytes || new Uint8Array(0), parts = p.split("/");
+      total += b.length;
+      const ext = (/\.([A-Za-z0-9]+)$/.exec(p) || [])[1];
+      const type = ext && FILE_TYPES[ext.toLowerCase()];
+      const isKredit = p === "KREDIT.md";
+      if (!isKredit && (parts.length < 2 || parts.length > 4 || !FILE_DIRS.includes(parts[0]) || !parts.every(x => SEG_RE.test(x)))) {
+        errors.push(`${p}: file pendukung harus di folder assets/ atau references/, dengan nama huruf, angka, titik, - atau _ saja.`);
+        continue;
+      }
+      if (seen.has(p.toLowerCase())) { errors.push(`${p}: nama file ganda.`); continue; }
+      seen.add(p.toLowerCase());
+      if (!type) { errors.push(`${p}: jenis file ini belum diterima. Yang boleh: ${Object.keys(FILE_TYPES).join(", ")}.`); continue; }
+      if (!b.length) { errors.push(`${p}: file kosong.`); continue; }
+      if (type === "teks") {
+        let t;
+        try { t = dec ? dec.decode(b) : Buffer.from(b).toString("utf8"); } catch { t = null; }
+        if (t === null || /[\u0000-\u0008\u000E-\u001F]/.test(t)) { errors.push(`${p}: isinya bukan teks biasa.`); continue; }
+        if (b.length > 100 * 1024) errors.push(`${p}: file teks terlalu besar (${ukuran(b.length)}). Batasnya 100 KB.`);
+        scan(t, BLOCK).forEach(x => errors.push(`${p} baris ${x.line}: ${x.msg}.`));
+        scan(t, WARN).forEach(x => warnings.push(`${p} baris ${x.line}: ${x.msg}.`));
+      } else if (!SNIFF[ext.toLowerCase()](b)) {
+        errors.push(`${p}: isinya tidak cocok dengan jenis .${ext}. Simpan ulang filenya dalam format itu.`);
+        continue;
+      }
+      kinds[type] = (kinds[type] || 0) + 1;
+      if (!isKredit && skillText) {
+        const dirs = parts.slice(0, -1).map((_, i) => parts.slice(0, i + 1).join("/") + "/").filter(d => d.split("/").length > 2);
+        if (![p, parts[parts.length - 1], ...dirs].some(x => skillText.includes(x))) unmentioned.push(p);
+      }
+    }
+    if (total > FILE_MAX_TOTAL) errors.push(`File pendukung terlalu besar (${ukuran(total)}). Batasnya ${ukuran(FILE_MAX_TOTAL)} untuk semua file. Kecilkan dulu, misalnya ubah WAV ke MP3, atau kirim lewat GitHub.`);
+    if (unmentioned.length) warnings.push(`File pendukung yang tidak disebut di SKILL.md: ${unmentioned.slice(0, 5).join(", ")}${unmentioned.length > 5 ? ` dan ${unmentioned.length - 5} lainnya` : ""}. Tulis di SKILL.md kapan file itu dipakai, supaya AI tahu.`);
+    if ((kinds.audio || kinds.gambar) && !seen.has("kredit.md")) warnings.push("Tidak ada KREDIT.md. Kalau ada file yang bukan buatanmu, tulis sumber dan lisensinya di KREDIT.md.");
+    return {errors, warnings, count: files.length, bytes: total, kinds};
+  }
+
+  const api = {checkSkill, checkMeta, checkFiles, NAME_RE, MAX_BYTES, FILE_MAX_TOTAL, FILE_MAX_COUNT, FILE_TYPES};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.SkillCheck = api;
 })(typeof window !== "undefined" ? window : globalThis);
