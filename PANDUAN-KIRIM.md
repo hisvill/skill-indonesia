@@ -37,16 +37,23 @@ Skill boleh membawa file yang dipakainya, misalnya efek suara, gambar contoh, at
 ## Cara 1: tanpa akun GitHub
 
 1. Buka [perpustakaan-skill.vercel.app/kirim.html](https://perpustakaan-skill.vercel.app/kirim.html).
-2. Pilih file SKILL.md atau tempel isinya, lalu isi data tampilannya. Kalau skill-mu punya file pendukung, pilih file .zip berisi folder skill lengkap.
+2. Pilih file SKILL.md atau tempel isinya, lalu isi data tampilannya. Kalau skill-mu punya file pendukung, pilih filenya di kolom **File pendukung**, dan tulis sumbernya di kolom **Sumber file** kalau ada yang bukan buatanmu.
 3. Perbaiki semua yang ditandai **Perlu diperbaiki**, centang persetujuan, lalu tekan **Kirim skill**.
 
 ## Cara 2: dengan akun GitHub
 
-1. Di halaman kirim, tekan **Unduh paket kiriman**, lalu ekstrak file .zip-nya. Isinya satu folder bernama sama dengan skill-mu.
-2. Buka [halaman upload repo ini](https://github.com/hisvill/skill-indonesia/upload/main/skills). GitHub otomatis membuat salinan (fork) untukmu.
-3. Seret folder hasil ekstrak ke halaman itu, tulis judul seperti `Skill baru: laporan-santri`, lalu pilih **Propose changes** dan **Create pull request**.
+Hanya pemilik repo yang bisa mengunggah file langsung ke repo ini. Jadi buat salinan (fork) dulu di akunmu, unggah skill ke salinan itu, lalu ajukan Pull Request.
 
-Kalau lebih suka cara biasa: fork, tambahkan folder di `skills/`, jalankan `node tools/periksa.js`, lalu buka Pull Request.
+1. Di halaman kirim, tekan **Unduh paket kiriman**, lalu ekstrak file .zip-nya. Isinya satu folder bernama sama dengan skill-mu.
+2. Buka [halaman fork repo ini](https://github.com/hisvill/skill-indonesia/fork), lalu tekan **Create fork**. Salinan repo muncul di akunmu, di alamat `github.com/<akunmu>/skill-indonesia`. Cukup sekali; kiriman berikutnya memakai salinan yang sama.
+3. Di salinanmu, buka folder `skills`, tekan **Add file** lalu **Upload files**. Seret folder hasil ekstrak ke halaman itu, lalu tekan **Commit changes**.
+4. Kembali ke halaman utama salinanmu, tekan **Contribute** lalu **Open pull request**. Tulis judul seperti `Skill baru: laporan-santri`, lalu tekan **Create pull request**.
+
+Lewat HP, folder tidak bisa diseret. Sesudah langkah 2, di salinanmu tekan **Add file** lalu **Create new file**, ketik nama `skills/laporan-santri/SKILL.md` (tanda `/` otomatis membuat folder), tempel isi SKILL.md, lalu tekan **Commit changes**. Ulangi untuk `skills/laporan-santri/meta.json` dan file teks lain seperti `KREDIT.md` atau `references/daftar.md`. File audio dan gambar lebih mudah diunggah dari komputer dengan langkah 3. Setelah semua file masuk, lanjut ke langkah 4.
+
+Kalau salinanmu sudah lama dibuat, tekan **Sync fork** di halaman utama salinan sebelum mengunggah.
+
+Kalau lebih suka cara biasa: clone salinanmu, tambahkan folder di `skills/`, jalankan `node tools/periksa.js`, push, lalu buka Pull Request.
 
 ## Setelah dikirim
 
