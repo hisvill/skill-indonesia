@@ -1,0 +1,375 @@
+{
+ "kanvas": {
+  "short": [
+   1080,
+   1920
+  ],
+  "video_panjang": [
+   1920,
+   1080
+  ],
+  "skala_ukuran": "sisi pendek / 1080",
+  "loop_detik": 8
+ },
+ "dasar": "#05060B",
+ "vignette": 0.3,
+ "grid": {
+  "langkah_px": 54,
+  "tebal_px": 2,
+  "warna": [
+   120,
+   150,
+   255
+  ],
+  "alpha": 0.16,
+  "fade_tepi": 0.55,
+  "siklus_geser_per_loop": 2,
+  "arah": "atas"
+ },
+ "varian": {
+  "1": {
+   "glow": [
+    {
+     "x": 0.88,
+     "y": 0.1,
+     "radius": 0.95,
+     "warna": [
+      40,
+      110,
+      255
+     ],
+     "kekuatan": 0.55
+    },
+    {
+     "x": 0.1,
+     "y": 0.92,
+     "radius": 0.9,
+     "warna": [
+      120,
+      60,
+      255
+     ],
+     "kekuatan": 0.5
+    }
+   ],
+   "kotak": [
+    {
+     "x": 0.8,
+     "y": 0.17,
+     "ukuran": 280,
+     "sudut": 8,
+     "warna1": [
+      45,
+      140,
+      195
+     ],
+     "warna2": [
+      110,
+      125,
+      235
+     ],
+     "alpha": 0.55,
+     "blur": 0,
+     "radius": 0.27,
+     "gerak_px": 26,
+     "fase": 0.0
+    },
+    {
+     "x": 0.157,
+     "y": 0.875,
+     "ukuran": 200,
+     "sudut": 0,
+     "warna1": [
+      210,
+      150,
+      60
+     ],
+     "warna2": [
+      190,
+      120,
+      50
+     ],
+     "alpha": 0.45,
+     "blur": 8,
+     "radius": 0.5,
+     "gerak_px": 20,
+     "fase": 0.35
+    }
+   ]
+  },
+  "2": {
+   "glow": [
+    {
+     "x": 0.12,
+     "y": 0.88,
+     "radius": 0.95,
+     "warna": [
+      255,
+      150,
+      40
+     ],
+     "kekuatan": 0.4
+    },
+    {
+     "x": 0.9,
+     "y": 0.12,
+     "radius": 0.9,
+     "warna": [
+      130,
+      70,
+      255
+     ],
+     "kekuatan": 0.5
+    }
+   ],
+   "kotak": [
+    {
+     "x": 0.06,
+     "y": 0.62,
+     "ukuran": 300,
+     "sudut": -9,
+     "warna1": [
+      215,
+      150,
+      50
+     ],
+     "warna2": [
+      190,
+      110,
+      60
+     ],
+     "alpha": 0.5,
+     "blur": 5,
+     "radius": 0.27,
+     "gerak_px": 24,
+     "fase": 0.1
+    },
+    {
+     "x": 0.88,
+     "y": 0.1,
+     "ukuran": 260,
+     "sudut": 14,
+     "warna1": [
+      130,
+      80,
+      235
+     ],
+     "warna2": [
+      80,
+      70,
+      215
+     ],
+     "alpha": 0.5,
+     "blur": 0,
+     "radius": 0.27,
+     "gerak_px": 24,
+     "fase": 0.55
+    },
+    {
+     "x": 0.92,
+     "y": 0.7,
+     "ukuran": 170,
+     "sudut": 0,
+     "warna1": [
+      40,
+      170,
+      200
+     ],
+     "warna2": [
+      50,
+      120,
+      190
+     ],
+     "alpha": 0.45,
+     "blur": 9,
+     "radius": 0.5,
+     "gerak_px": 18,
+     "fase": 0.8
+    }
+   ]
+  },
+  "3": {
+   "glow": [
+    {
+     "x": 0.9,
+     "y": 0.9,
+     "radius": 0.95,
+     "warna": [
+      30,
+      190,
+      255
+     ],
+     "kekuatan": 0.45
+    },
+    {
+     "x": 0.1,
+     "y": 0.1,
+     "radius": 0.9,
+     "warna": [
+      110,
+      60,
+      255
+     ],
+     "kekuatan": 0.5
+    }
+   ],
+   "kotak": [
+    {
+     "x": 0.05,
+     "y": 0.46,
+     "ukuran": 300,
+     "sudut": -12,
+     "warna1": [
+      60,
+      120,
+      230
+     ],
+     "warna2": [
+      100,
+      90,
+      210
+     ],
+     "alpha": 0.5,
+     "blur": 2,
+     "radius": 0.27,
+     "gerak_px": 24,
+     "fase": 0.2
+    },
+    {
+     "x": 0.92,
+     "y": 0.55,
+     "ukuran": 200,
+     "sudut": 0,
+     "warna1": [
+      40,
+      175,
+      205
+     ],
+     "warna2": [
+      50,
+      120,
+      190
+     ],
+     "alpha": 0.45,
+     "blur": 9,
+     "radius": 0.5,
+     "gerak_px": 20,
+     "fase": 0.65
+    },
+    {
+     "x": 0.16,
+     "y": 0.1,
+     "ukuran": 250,
+     "sudut": 9,
+     "warna1": [
+      125,
+      75,
+      235
+     ],
+     "warna2": [
+      80,
+      70,
+      215
+     ],
+     "alpha": 0.45,
+     "blur": 0,
+     "radius": 0.27,
+     "gerak_px": 22,
+     "fase": 0.4
+    }
+   ]
+  },
+  "4": {
+   "glow": [
+    {
+     "x": 0.1,
+     "y": 0.1,
+     "radius": 0.95,
+     "warna": [
+      255,
+      90,
+      90
+     ],
+     "kekuatan": 0.38
+    },
+    {
+     "x": 0.9,
+     "y": 0.9,
+     "radius": 0.9,
+     "warna": [
+      90,
+      80,
+      255
+     ],
+     "kekuatan": 0.5
+    }
+   ],
+   "kotak": [
+    {
+     "x": 0.1,
+     "y": 0.1,
+     "ukuran": 280,
+     "sudut": -10,
+     "warna1": [
+      230,
+      100,
+      100
+     ],
+     "warna2": [
+      150,
+      70,
+      175
+     ],
+     "alpha": 0.45,
+     "blur": 0,
+     "radius": 0.27,
+     "gerak_px": 24,
+     "fase": 0.0
+    },
+    {
+     "x": 0.9,
+     "y": 0.88,
+     "ukuran": 300,
+     "sudut": 12,
+     "warna1": [
+      100,
+      90,
+      235
+     ],
+     "warna2": [
+      70,
+      80,
+      210
+     ],
+     "alpha": 0.5,
+     "blur": 2,
+     "radius": 0.27,
+     "gerak_px": 24,
+     "fase": 0.5
+    },
+    {
+     "x": 0.08,
+     "y": 0.72,
+     "ukuran": 150,
+     "sudut": 0,
+     "warna1": [
+      210,
+      150,
+      60
+     ],
+     "warna2": [
+      190,
+      120,
+      50
+     ],
+     "alpha": 0.5,
+     "blur": 8,
+     "radius": 0.5,
+     "gerak_px": 18,
+     "fase": 0.75
+    }
+   ]
+  }
+ },
+ "catatan": "x dan y adalah pecahan lebar dan tinggi kanvas. radius glow dikali sisi pendek. ukuran dan blur dikali (sisi pendek / 1080)."
+}
