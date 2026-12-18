@@ -1,9 +1,10 @@
 {
-  "name": "google stley video editor v1.7 free",
+  "name": "Google Style Video Editor v1.7",
   "seg": "kreator",
-  "short": "Skill ini cocok untuk bikin video terutama konten kreator",
-  "desc": "Nah di skill ini udah lengkap mulai dari video short, video panjang Dan storyboard serta script nya",
-  "ask": "Contoh : buatkan video tentang rust",
+  "short": "Bikin video gaya presentasi produk, short 9:16 atau YouTube panjang 16:9",
+  "desc": "Memandu pembuatan video bergaya presentasi produk (latar gelap, glow, kotak kaca melayang, grid, teks besar) dari awal sampai akhir: tanya format dan topik, tulis script untuk Speechma, storyboard bertimecode dari VO asli, lalu render dengan FFmpeg. Bisa untuk Shorts, Reels, TikTok, atau video YouTube panjang. Karakter maskot opsional, pakai gambar milikmu sendiri.",
+  "ask": "Buatkan video short tentang bahasa pemrograman Rust",
+  "keys": "video editor motion graphic ffmpeg storyboard script youtube shorts reels tiktok presentasi produk google apple",
   "author": "Mas Code",
   "status": "komunitas"
 }
