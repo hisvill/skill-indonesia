@@ -1,0 +1,63 @@
+=====================================================================
+JUDUL      : [judul script]
+FORMAT     : [Short 9:16 1080x1920 / Video panjang 16:9 1920x1080]
+DURASI     : [90 detik = HOOK 25 + INTRO 5 + PEMBAHASAN 60]
+SUARA      : Speechma (teks polos)
+TANGGAL    : [tanggal pembuatan]
+=====================================================================
+
+CATATAN RISET
+- Fakta kunci: ...
+- Sumber (judul/situs + tanggal cek): ...
+- Belum pasti / perlu dicek: ...
+
+CATATAN EJAAN (kata yang berpotensi salah dibaca Speechma)
+- [kata] -> [ejaan bunyi]
+
+=====================================================================
+SCRIPT PER BAGIAN
+=====================================================================
+[HOOK | 0:00-0:25 | +-65 kata]
+...
+
+[INTRO | 0:25-0:30 | +-13 kata]
+...
+
+[PEMBAHASAN | 0:30-1:30 | +-160 kata]
+...
+
+[RANGKUMAN | bagian akhir pembahasan | +-30 kata]
+...
+
+Perkiraan total: [..] kata = [..] detik
+
+=====================================================================
+TEKS LENGKAP UNTUK SPEECHMA (salin blok ini saja)
+=====================================================================
+[teks polos satu blok, tanpa label bagian, tanpa emoji/markdown/tanda pisah panjang]
+
+=====================================================================
+STORYBOARD (perkiraan; dikoreksi setelah VO asli dikirim)
+=====================================================================
+No | Waktu       | Isi VO (ringkas) | Visual / elemen | Bg (1-4) | Teks kartu/layar | Transisi | SFX (jenis)
+01 | 0:00-0:06   | ...              | ...             | 1        | ...              | ...      | ...
+
+=====================================================================
+BAHAN YANG DIBUTUHKAN
+=====================================================================
+Logo               : ...   (PNG transparan)
+Ikon               : ...
+Foto/screenshot    : ...
+Karakter           : ekspresi ... (gambar dari pengguna; kosongkan bila tanpa karakter)
+Font               : ...   (yang terpasang; lihat references/tipografi.md)
+SFX                : jenis ... (resep di references/sfx.md atau paket SFX pengguna)
+Lain-lain          : ...
+Sudah ada di skill : ...
+Perlu dari pengguna: ...
+
+=====================================================================
+LANGKAH BERIKUTNYA
+=====================================================================
+1. Rekam VO di Speechma dari blok "TEKS LENGKAP UNTUK SPEECHMA".
+2. Siapkan bahan di bagian "Perlu dari pengguna".
+3. Kirim mp3 VO + bahan, lalu bilang "mulai". Storyboard final dibuat dari VO asli, lalu bahan dikonfirmasi sebelum render.
