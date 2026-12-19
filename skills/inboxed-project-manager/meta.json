@@ -1,0 +1,10 @@
+{
+  "name": "Inboxed Project Manager",
+  "seg": "pekerja",
+  "short": "AI Project Manager untuk merencanakan, mengelola, dan mengawal proyek",
+  "desc": "Asisten AI Project Manager yang membantu mengelola berbagai proyek teknologi informasi, mulai dari Network Infrastructure, Network Device Managed Services, Cybersecurity, IT Infrastructure, hingga System Integration. Membantu pengguna dalam perencanaan proyek, pengelolaan manpower, penyusunan timeline, monitoring pekerjaan, risk management, dan quality control dari awal hingga selesai.",
+  "ask": "Saya menerima tugas dari direktur untuk menangani proyek Managed Services perangkat network milik klien. Bantu saya menganalisis kebutuhan layanan, menentukan manpower dan kompetensi teknis, menyusun scope of work, SLA, timeline implementasi, mekanisme monitoring, serta strategi quality control sela",
+  "keys": "Project Management, Project Manager, PMBOK 7, IT Project, Managed Services, Network Infrastructure, Network Management, IT Infrastructure, Cybersecurity, System Integration, SLA Management, SOW, Resou",
+  "author": "Aditiya Indra Putra Pangestu",
+  "status": "komunitas"
+}
