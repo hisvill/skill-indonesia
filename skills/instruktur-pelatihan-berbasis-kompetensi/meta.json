@@ -1,0 +1,9 @@
+{
+  "name": "Materi Pelatihan Berbasis Kompentensi",
+  "seg": "guru",
+  "short": "Materi Presentasi, modul pembelajaran, panduan mengajar.",
+  "desc": "Menelusuri Standar Unit Kompetensi, menjabarkan dan mengembangkannya.",
+  "ask": "Gunakan skill berikut dalam membuat materi pelatihan lengkap untuk unit kompetensi [masukkan kode unit]",
+  "author": "Om Jun",
+  "status": "komunitas"
+}
