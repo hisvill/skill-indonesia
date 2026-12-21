@@ -1,0 +1,10 @@
+{
+  "name": "Menyederhanakan teks yang sulit dipahami",
+  "seg": "umum",
+  "short": "Mengubah teks panjang atau rumit menjadi ringkasan sederhana",
+  "desc": "Skill ini mengubah pesan WhatsApp panjang, email, surat edaran, syarat dan ketentuan, catatan rapat, atau penjelasan teknis menjadi ringkasan yang jernih dan daftar cek langkah yang harus dilakukan. Semua angka, tanggal, dan nama dipertahankan persis seperti aslinya tanpa menambah opini atau fakta dari luar.",
+  "ask": "Sederhanakan pengumuman ini: Sehubungan dengan dilaksanakannya pemeliharaan sistem pembayaran digital (maintenance) pada tanggal 25 Desember 2026 pukul 22.00–24.00 WIB, seluruh transaksi virtual account dan QRIS sementara tidak dapat diproses.",
+  "keys": "ringkas sederhanakan teks rumit bahasa sederhana checklist whatsapp surat edaran",
+  "author": "Xyrozy 17",
+  "status": "komunitas"
+}
