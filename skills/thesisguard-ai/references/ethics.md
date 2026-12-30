@@ -1,0 +1,4 @@
+# Research ethics
+Check: informed consent (voluntary, withdrawal, recording), assent plus guardian consent for minors, anonymity or confidentiality (look for names, IDs, faces in appendices), data storage, retention and deletion, personal data law applicable to the location (in Indonesia, UU 27/2022 on Personal Data Protection; verify current implementing rules), site permission, ethics approval where required, conflicts of interest, power relations (teacher researching own students, manager researching staff), incentives, secondary data licences.
+
+Flag as Critical: identifiable sensitive data exposed, data collected from vulnerable people without the required consent or approval. Advise removing or anonymizing before sharing the file. Never help backdate approval or create consent records after the fact.

@@ -1,0 +1,9 @@
+{
+  "name": "Pembantu membuat skripsi",
+  "seg": "mahasiswa",
+  "short": "Review, verifikasi, dan perbaiki skripsi, tesis.",
+  "desc": "Membantu mahasiswa S1- S3 untuk mereview proposal, skripsi, tesis, dan disertasi secara kritis, mulai dari metodologi, sitasi, data, hingga format, lalu memberi saran perbaikan tanpa mengarang data atau referensi.",
+  "ask": "• \"Cek bab 1 skripsi saya, apakah latar belakang dan rumusan masalahnya sudah nyambung?\"\n• \"Apakah research gap di proposal tesis saya sudah kuat?\"\n• \"Periksa apakah semua sitasi di naskah ini ada di daftar pustaka.\"\n• \"Cek margin, spasi, dan penomoran halaman sesuai pedoman kampus yang saya unggah.",
+  "author": "Elbandito 3.0",
+  "status": "komunitas"
+}
