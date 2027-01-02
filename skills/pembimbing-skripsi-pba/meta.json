@@ -1,0 +1,11 @@
+{
+  "order": 40,
+  "seg": "mahasiswa",
+  "name": "Pembimbing Skripsi PBA",
+  "short": "Bimbingan dan review skripsi Pendidikan Bahasa Arab",
+  "desc": "Membantu mahasiswa Pendidikan Bahasa Arab menguji judul, mereview tiap bab, memilih metode, menyusun instrumen, mengecek teks Arab, dan latihan sidang. Tidak menuliskan bab utuh dan tidak mengarang referensi.",
+  "ask": "Review bab 1 skripsiku tentang maharah kalam siswa MTs, sebutkan yang paling perlu diperbaiki: (tempel naskahmu)",
+  "keys": "skripsi pba pendidikan bahasa arab pembimbing review proposal judul bab maharah nahwu sharaf transliterasi sidang munaqasyah",
+  "author": "Hisvill",
+  "status": "pilihan"
+}
